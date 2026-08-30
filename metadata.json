@@ -1,0 +1,6 @@
+{
+  "name": "CodeBodha - Explain My Project AI",
+  "description": "AI-powered codebase explorer and visualizer to navigate, understand, and master any project before writing code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
